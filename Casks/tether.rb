@@ -1,6 +1,6 @@
 cask "tether" do
-  version "0.4.1"
-  sha256 "70f23a209bce499f0f21aea1221d7aebf0fd4874bf9663fa7632cec3a78d4c69"
+  version "0.5.0"
+  sha256 "e69e6c64dab9ff41442f023ddf5d1a22912f2e6364cf08d98f42c4a995e8a005"
 
   url "https://github.com/ldakhoa/tether/releases/download/v#{version}/Tether-#{version}.dmg"
   name "Tether"
