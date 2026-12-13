@@ -3,7 +3,7 @@ class Tether < Formula
   homepage "https://github.com/ldakhoa/tether"
   url "https://github.com/ldakhoa/tether/releases/download/v0.4.0/tether-cli-tether-0.4.0.tgz"
   version "0.4.0"
-  sha256 "3e644bacabe44988ac8ec6fa84e56b85f215e6c31fb749fa56d0808a49c91301"
+  sha256 "ebfd35957346e7855c64cec46b6a72aa30c3631750b8763e381366ef09969db6"
   license "GPL-3.0-only"
 
   depends_on arch: :arm64
