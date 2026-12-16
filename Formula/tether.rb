@@ -1,9 +1,9 @@
 class Tether < Formula
   desc "Run Tether's standalone device host and browser UI"
   homepage "https://github.com/ldakhoa/tether"
-  url "https://github.com/ldakhoa/tether/releases/download/v0.6.0/tether-cli-tether-0.6.0.tgz"
-  version "0.6.0"
-  sha256 "f0fcb7a02dae2c068d22a891b5906deeace55553eb064d9487341683701015ca"
+  url "https://github.com/ldakhoa/tether/releases/download/v0.6.1/tether-cli-tether-0.6.1.tgz"
+  version "0.6.1"
+  sha256 "b3917bdba76e8f07687d894f36c65bf203cd2a5cdcc2756eb31a102ed392ed3a"
   license "GPL-3.0-only"
 
   depends_on arch: :arm64
